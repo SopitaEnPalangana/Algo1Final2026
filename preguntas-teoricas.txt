@@ -1,0 +1,35 @@
+Que son los paradigmas, comparar Estructurado VS Objetos.
+
+Un paradigma es un sistema de creencias, valores, principios y modelos aceptados para interpretar
+una realidad, en este caso, una manera de programar. Por ejemplo, el Paradigma Estructurado en la
+programación se refiere la organización del código mediante funciones y procedimientos
+secuenciales; en cambio el paradigma orientado a objetos modela el desarrollo del software basandose
+en la agrupacion de datos y comportamientos en un "objeto", que será un modelo de algún componente
+específico en el sistema que queramos representar
+
+¿Qué es la Abstracción, dar ejemplos?
+
+La Abstracción se refiere a simplificar la complejidad del problema, la realidad, mostrando sólo
+los detalles esenciales de un objeto o sistema, ocultando todo lo innecesario. El nivel de 
+Abstracción que manejemos dependerá del problema que queramos solucionar y qué tanta especifidad
+necesitemos en nuestra representación del sistema. Por ejemplo si el problema es administrar
+la agenda de un peluquero canino, probablemente no importe el color de los ojos de cada perro, 
+pero si su raza y actitud frente a otros perros, para decidir cuándo agendarlo.
+
+¿Qué es el Isomorfismo Estructuras y el GAP semántico?
+
+El Isomorfismo Estructural se refiere a la posibilidad de resolver un problema de diversas
+maneras, sin perdida de información por ejemplo o sin diferencias significativas en el 
+rendimiento. 
+El GAP semánticoes la distancia conceptual entre el problema y la representación del problema,
+sea en diagramas, código, gráficos, etc. El objetivo siempre es achicar esa brecha, para que,
+por ejemplo, su representación en el código sea lo más fiel o cercana a la realidad.
+
+¿Qué es un Puntero? Dar un ejemplo de creación Objeto en Memoria dinámica
+
+Un puntero es una variable que almacena una dirección de memoria de otra variable; esto nos
+permite apuntar a una variable única en lugar de estar creando copias y copias de una misma 
+variable a lo largo del código, cada vez que necesitemos referirnos a ella. 
+
+Ejemplo: 
+Vendedor* Anita = new Vendedor("Anita Rebollo", 27);  
